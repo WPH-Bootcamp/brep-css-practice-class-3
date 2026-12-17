@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" class="dark" id="html">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Materi 8 - Dark Theme</title>
+    <link rel="stylesheet" href="../output.css" />
+  </head>
+  <body>
+    <div class="bg-slate-200 h-screen w-full dark:text-white dark:bg-black">
+      <h1 class="text-3xl font-bold">Hello Dunia</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Error nesciunt
+        nemo unde reprehenderit fugiat eveniet, iure reiciendis minus libero in
+        velit. Voluptatibus, alias vel iure hic consequatur incidunt
+        consectetur. Sequi quos exercitationem commodi porro suscipit est, saepe
+      </p>
+
+      <button
+        id="toggleButton"
+        class="dark:bg-white dark:text-black bg-black text-white py-3 px-5"
+      >
+        Ubah Tema
+      </button>
+    </div>
+
+    <script>
+      const toggleButton = document.getElementById('toggleButton');
+      const html = document.getElementById('html');
+
+      toggleButton.addEventListener('click', (e) => {
+        html.classList.toggle('dark');
+      });
+    </script>
+  </body>
+</html>
